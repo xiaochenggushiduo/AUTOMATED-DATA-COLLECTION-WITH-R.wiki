@@ -1,0 +1,96 @@
+
+The introductory example has elegantly sidestepped some of the more serious questions that
+are likely to arise when approaching a research problem. What type of data is most suited to
+answer your question? Is the quality of the data sufficiently high to answer your question?
+Is the information systematically flawed? Although this is not a book on research design or
+advanced statistical methods to tackle noise in data, we want to emphasize these questions
+before we start harvesting gigabytes of information.
+When you look at online data, you have to keep its origins in mind. Information can be What is the
+firsthand, like posts on Twitter or secondhand data that have been copied from an offline primary source
+source, or even scraped from elsewhere. There may be situations where you are unable to of secondary
+data? retrace the source of your data. If so, does it make sense to use data from the Web? We think
+the answer is yes.
+Regarding the transparency of the data generation, web data do not differ much from
+other secondary sources. Consider Wikipedia as a popular example. It has often been debated
+whether it is legitimate to quote the online encyclopedia for scientific and journalistic pur￾poses. The same concerns are equally valid if one cares to use data from Wikipedia tables or
+texts for analysis. It has been shown that Wikipedia’s accuracy varies. While some studies
+find that Wikipedia is comparable to established encyclopedias (Chesney 2006; Giles 2005;
+Reavley et al. 2012), others suggest that the quality might, at times, be inferior (Clauson
+et al. 2008; Leithner et al. 2010; Rector 2008). But how do you know when relying on one
+specific article? It is always recommended to find a second source and to compare the content.
+3The watchful eye has already noticed a link on the site that leads to a map visualizing the locations as we did
+in Figure 1.1. We acknowledge the work, but want to be able to generate such output ourselves.
+8 AUTOMATED DATA COLLECTION WITH R
+If you are unsure whether the two sources share a common source, you should repeat the
+process. Such cross-validations should be standard for the use of any secondary data source,
+as reputation does not prevent random or systematic errors.
+Data quality Besides, data quality is nothing that is stuck to the data like a badge, but rather depends
+depends on the
+user’s purposes
+on the application. A sample of tweets on a random day might be sufficient to analyze the
+use of hash tags or gender-specific use of words, but is less useful for predicting electoral
+outcomes when the sample happens to have been collected on the day of the Republican
+National Convention. In the latter case, the data are likely to suffer from a bias due to the
+collection day, that is, they lack quality in terms of “representativeness.” Therefore, the only
+standard is the one you establish yourself. As a matter of fact, quality standards are more alike
+when dealing with factual data—the African elephant population most likely has not tripled
+in the past 6 months and Washington D.C., not New York, is the capital of the United States.
+Why web data To be sure, while it is not the case that demands on data quality should be lower when
+can be of
+higher quality
+for the user
+working with online data, the concerns might be different. Imagine you want to know what
+people think about a new phone. There are several standard approaches to deal with this
+problem in market research. For example, you could conduct a telephone survey and ask
+hundreds of people if they could imagine buying a particular phone and the features in
+which they are most interested. There are plenty of books that have been written about the
+pitfalls of data quality that are likely to arise in such scenarios. For example, are the people
+“representative” of the people I want to know something about? Are the questions that I pose
+suited to solicit the answers to my problem?
+Another way to answer this question with data could be to look for “proxies,” that is,
+indicators that do not directly measure the product’s popularity itself, but which are strongly
+related. If the meaning of popularity entails that people prefer one product over a competing
+one, an indirect measurement of popularity could be the sales statistics on commercial
+websites. These statistics usually contain rankings of all phones currently on sale. Again,
+questions of representativeness arise—both with regard to the listed phones (are some phones
+not on the list because the commercial website does not sell them?) and the customers (who
+buy phones from the Web and from a particular site?). Nevertheless, the ranking does provide
+a more comprehensive image of the phone market—possibly more comprehensive than any
+reasonably priced customer survey could ever hope to be. The availability of entirely new
+information is probably the most important argument for the use of online data, as it allows
+us to answer new questions or to get a deeper understanding of existing questions. Certainly,
+hand in hand with this added value arise new questions of data quality—can phones of
+different generations be compared at all, and can we say anything about the stability of such
+a ranking? In many situations, choosing a data source is a trade-off between advantages and
+disadvantages, accuracy versus completeness, coverage versus validity, and so forth.
+To sum up, deciding which data to collect for your application can be difficult. We propose
+five steps that might help to guide your data collection process:
+1. Make sure you know exactly what kind of information you need. This can be
+specific (“the gross domestic product of all OECD countries for the last 10 years”) or
+vague (“peoples’ opinion on company X’s new phone,” “collaboration among members
+of the US senate”).
+2. Find out whether there are any data sources on the Web that might provide direct
+or indirect information on your problem. If you are looking for hard facts, this is
+probably easy. If you are interested in rather vague concepts, this is more difficult.
+INTRODUCTION 9
+A country’s embassy homepage might be a valuable source for foreign policy action
+that is often hidden behind the curtain of diplomacy. Tweets might contain opinion
+trends on pretty much everything, commercial platforms can inform about customers’
+satisfaction with products, rental rates on property websites might hold information
+on current attractiveness of city quarters....
+3. Develop a theory of the data generation process when looking into potential
+sources. When were the data generated, when were they uploaded to the Web, and by
+whom? Are there any potential areas that are not covered, consistent or accurate, and
+are you able to identify and correct them?
+4. Balance advantages and disadvantages of potential data sources. Relevant aspects
+might be availability (and legality!), costs of collection, compatibility of new sources
+with existing research, but also very subjective factors like acceptance of the data
+source by others. Also think about possible ways to validate the quality of your data.
+Are there other, independent sources that provide similar information so that random
+cross-checks are possible? In case of secondary data, can you identify the original
+source and check for transfer errors?
+5. Make a decision! Choose the data source that seems most suitable, document your
+reasons for the decision, and start with the preparations for the collection. If it is
+feasible, collect data from several sources to validate data sources. Many problems
+and benefits of various data collection strategies come to light only after the actual
+collection
