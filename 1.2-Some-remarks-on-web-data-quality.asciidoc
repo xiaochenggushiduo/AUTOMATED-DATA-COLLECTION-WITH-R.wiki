@@ -65,10 +65,12 @@ a ranking? In many situations, choosing a data source is a trade-off between adv
 disadvantages, accuracy versus completeness, coverage versus validity, and so forth.
 To sum up, deciding which data to collect for your application can be difficult. We propose
 five steps that might help to guide your data collection process:
+
 1. Make sure you know exactly what kind of information you need. This can be
 specific (“the gross domestic product of all OECD countries for the last 10 years”) or
 vague (“peoples’ opinion on company X’s new phone,” “collaboration among members
 of the US senate”).
+
 2. Find out whether there are any data sources on the Web that might provide direct
 or indirect information on your problem. If you are looking for hard facts, this is
 probably easy. If you are interested in rather vague concepts, this is more difficult.
@@ -78,10 +80,12 @@ that is often hidden behind the curtain of diplomacy. Tweets might contain opini
 trends on pretty much everything, commercial platforms can inform about customers’
 satisfaction with products, rental rates on property websites might hold information
 on current attractiveness of city quarters....
+
 3. Develop a theory of the data generation process when looking into potential
 sources. When were the data generated, when were they uploaded to the Web, and by
 whom? Are there any potential areas that are not covered, consistent or accurate, and
 are you able to identify and correct them?
+
 4. Balance advantages and disadvantages of potential data sources. Relevant aspects
 might be availability (and legality!), costs of collection, compatibility of new sources
 with existing research, but also very subjective factors like acceptance of the data
@@ -89,6 +93,7 @@ source by others. Also think about possible ways to validate the quality of your
 Are there other, independent sources that provide similar information so that random
 cross-checks are possible? In case of secondary data, can you identify the original
 source and check for transfer errors?
+
 5. Make a decision! Choose the data source that seems most suitable, document your
 reasons for the decision, and start with the preparations for the collection. If it is
 feasible, collect data from several sources to validate data sources. Many problems
